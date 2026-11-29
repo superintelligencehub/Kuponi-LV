@@ -4,7 +4,7 @@
   "name": "AD Baltic",
   "category": "auto",
   "id": "adbaltic-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -13,7 +13,7 @@
   "name": "Amber Auto",
   "category": "auto",
   "id": "amberauto-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -22,7 +22,7 @@
   "name": "Auto Amarket",
   "category": "auto",
   "id": "autoamarket-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -31,7 +31,7 @@
   "name": "Autodoc",
   "category": "auto",
   "id": "autodoc-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -40,7 +40,7 @@
   "name": "Autoplius",
   "category": "auto",
   "id": "autoplius-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -49,7 +49,7 @@
   "name": "Gotika Auto",
   "category": "auto",
   "id": "gotikaauto-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.gotikaauto.lv",
   "url": "https://www.gotikaauto.lv/",
   "status": "no-deals",
@@ -63,7 +63,7 @@
   "name": "Inter Cars",
   "category": "auto",
   "id": "intercars-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -72,7 +72,7 @@
   "name": "Kool",
   "category": "auto",
   "id": "kool-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://kool.lv",
   "url": "https://kool.lv/",
   "status": "blocked",
@@ -86,7 +86,7 @@
   "name": "Neste",
   "category": "auto",
   "id": "neste-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.neste.lv",
   "url": "https://www.neste.lv/",
   "status": "blocked",
@@ -104,7 +104,7 @@
   "name": "Riepas1",
   "category": "auto",
   "id": "riepas1-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://riepas1.lv",
   "url": "https://riepas1.lv/lv",
   "status": "no-deals",
@@ -120,7 +120,7 @@
   "name": "Riepu centrs",
   "category": "auto",
   "id": "riepu-centrs-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -129,7 +129,7 @@
   "name": "Riepu serviss",
   "category": "auto",
   "id": "riepuserviss-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://riepuserviss.lv",
   "url": "https://riepuserviss.lv/",
   "status": "no-deals",
@@ -143,7 +143,7 @@
   "name": "Viada",
   "category": "auto",
   "id": "viada-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.viada.lv",
   "url": "https://www.viada.lv/",
   "status": "no-deals",
@@ -161,7 +161,7 @@
   "name": "Vianor",
   "category": "auto",
   "id": "vianor-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.nokiantyres.com",
   "url": "https://www.nokiantyres.com/",
   "status": "no-deals",
@@ -175,41 +175,34 @@
   "name": "Virši",
   "category": "auto",
   "id": "virsi-lv",
-  "checked": "2026-11-22",
-  "origin": "https://www.virsi.lv",
-  "url": "https://www.virsi.lv/lv/privatpersonam",
-  "status": "no-deals",
-  "platform": "html",
-  "saleLinks": [
-   "https://www.virsi.lv/lv/privatpersonam/ipasie-piedavajumi",
-   "https://www.virsi.lv/lv/privatpersonam/edieni-dzerieni-pakalpojumi"
-  ],
-  "sample": 0,
-  "note": "Цен со скидкой на сайте не найдено даже в браузере (акции в PDF/картинках/приложении)"
+  "checked": "2026-11-29",
+  "status": "blocked",
+  "note": "HTTP 403, проверка бота"
  },
  {
   "domain": "apotheka.lv",
   "name": "Apotheka",
   "category": "beauty",
   "id": "apotheka-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.apotheka.lv",
   "url": "https://www.apotheka.lv/",
   "status": "auto",
   "platform": "html",
   "saleUrls": [
+   "https://www.apotheka.lv/",
+   "https://www.apotheka.lv/piedavajumi",
    "https://www.apotheka.lv/noliktavas-atlaides",
-   "https://www.apotheka.lv/produkti/ipasie-piedavajumi",
-   "https://www.apotheka.lv/piedavajumi/visi-ipasie-piedavajumi/menesa-piedavajumi"
+   "https://www.apotheka.lv/piedavajumi/visi-ipasie-piedavajumi"
   ],
-  "sample": 98
+  "sample": 166
  },
  {
   "domain": "apteka.lv",
   "name": "Apteka",
   "category": "beauty",
   "id": "apteka-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -218,16 +211,16 @@
   "name": "Aptieku alianse",
   "category": "beauty",
   "id": "aptiekualianse-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
-  "note": "ENOTFOUND"
+  "note": "UND_ERR_CONNECT_TIMEOUT"
  },
  {
   "domain": "benu.lv",
   "name": "Benu",
   "category": "beauty",
   "id": "benu-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.benu.lv",
   "url": "https://www.benu.lv/",
   "status": "auto",
@@ -237,14 +230,14 @@
    "https://www.benu.lv/e-aptieka/noliktavas-atlaides",
    "https://www.benu.lv/bagatini-uzturu-rudeni-atlaides-lidz-50"
   ],
-  "sample": 58
+  "sample": 61
  },
  {
   "domain": "douglas.lv",
   "name": "Douglas",
   "category": "beauty",
   "id": "douglas-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.douglas.lv",
   "url": "https://www.douglas.lv/",
   "status": "auto",
@@ -255,14 +248,14 @@
    "https://www.douglas.lv/lv/outlet/",
    "https://www.douglas.lv/lv/black-friday/"
   ],
-  "sample": 92
+  "sample": 240
  },
  {
   "domain": "euroaptieka.lv",
   "name": "Euroaptieka",
   "category": "beauty",
   "id": "euroaptieka-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.euroaptieka.lv",
   "url": "https://www.euroaptieka.lv/",
   "status": "no-deals",
@@ -280,7 +273,7 @@
   "name": "Ģimenes aptieka",
   "category": "beauty",
   "id": "gimenesaptieka-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -289,7 +282,7 @@
   "name": "Inglot",
   "category": "beauty",
   "id": "inglot-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "DEPTH_ZERO_SELF_SIGNED_CERT"
  },
@@ -298,23 +291,25 @@
   "name": "Kristiāna",
   "category": "beauty",
   "id": "kristiana-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.kristiana.lv",
   "url": "https://www.kristiana.lv/",
   "status": "auto",
   "platform": "html",
   "saleUrls": [
+   "https://www.kristiana.lv/",
    "https://www.kristiana.lv/menesa-piedavajumi",
-   "https://www.kristiana.lv/akcijas"
+   "https://www.kristiana.lv/akcijas",
+   "https://www.kristiana.lv/black-friday-2026"
   ],
-  "sample": 24
+  "sample": 57
  },
  {
   "domain": "lyko.lv",
   "name": "Lyko",
   "category": "beauty",
   "id": "lyko-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ERR_TLS_CERT_ALTNAME_INVALID"
  },
@@ -323,7 +318,7 @@
   "name": "Mana aptieka",
   "category": "beauty",
   "id": "manaaptieka-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://manaaptieka.lv",
   "url": "https://manaaptieka.lv/",
   "status": "no-deals",
@@ -337,7 +332,7 @@
   "name": "Mēness aptieka",
   "category": "beauty",
   "id": "menessaptieka-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.menessaptieka.lv",
   "url": "https://www.menessaptieka.lv/",
   "status": "no-deals",
@@ -351,7 +346,7 @@
   "name": "Multilukss",
   "category": "beauty",
   "id": "multilukss-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -360,7 +355,7 @@
   "name": "Notino",
   "category": "beauty",
   "id": "notino-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -369,7 +364,7 @@
   "name": "Sentor",
   "category": "beauty",
   "id": "sentor-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -378,7 +373,7 @@
   "name": "Siberika",
   "category": "beauty",
   "id": "siberika-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://siberika.lv",
   "url": "https://siberika.lv/cgi-sys/suspendedpage.cgi",
   "status": "no-deals",
@@ -392,7 +387,7 @@
   "name": "Grāmatnīca",
   "category": "books",
   "id": "gramatnica-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://gramatnica.lv",
   "url": "https://gramatnica.lv/",
   "status": "no-deals",
@@ -406,7 +401,7 @@
   "name": "Jānis Roze",
   "category": "books",
   "id": "jr-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -415,25 +410,25 @@
   "name": "Kanclers",
   "category": "books",
   "id": "kanclers-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://kanclers.lv",
   "url": "https://kanclers.lv/",
   "status": "auto",
   "platform": "html",
   "saleUrls": [
    "https://kanclers.lv/",
+   "https://kanclers.lv/velosipedi/izpardosana",
    "https://kanclers.lv/velosipedi/izpardosana/velosipeds-limber-18-zils-ar-rlimc1820",
-   "https://kanclers.lv/velosipedi/izpardosana/velosipeds-limber-20-grafit-ar-rlimc2030",
-   "https://kanclers.lv/velosipedi/izpardosana/velosipeds-core-27-5-neozals-gbp-r015031-19"
+   "https://kanclers.lv/velosipedi/izpardosana/velosipeds-limber-20-grafit-ar-rlimc2030"
   ],
-  "sample": 29
+  "sample": 83
  },
  {
   "domain": "zvaigzne.lv",
   "name": "Zvaigzne ABC",
   "category": "books",
   "id": "zvaigzne-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.zvaigzne.lv",
   "url": "https://www.zvaigzne.lv/",
   "status": "auto",
@@ -448,7 +443,7 @@
   "name": "Akcijas.lv",
   "category": "deals",
   "id": "akcijas-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "EAI_AGAIN"
  },
@@ -457,21 +452,21 @@
   "name": "Atlaides.lv",
   "category": "deals",
   "id": "atlaides-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://atlaides.lv",
   "url": "https://atlaides.lv/",
   "status": "no-deals",
   "platform": "html",
   "saleLinks": [],
   "sample": 0,
-  "note": "Публичных цен со скидкой не найдено (акции в PDF/картинках/приложении)"
+  "note": "Цен со скидкой на сайте не найдено даже в браузере (акции в PDF/картинках/приложении)"
  },
  {
   "domain": "cenuklubs.lv",
   "name": "Cenu klubs",
   "category": "deals",
   "id": "cenuklubs-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://cenuklubs.lv",
   "url": "https://cenuklubs.lv/",
   "status": "no-deals",
@@ -485,7 +480,7 @@
   "name": "Cido",
   "category": "deals",
   "id": "cido-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "UND_ERR_CONNECT_TIMEOUT"
  },
@@ -494,7 +489,7 @@
   "name": "Iepirkumi.lv",
   "category": "deals",
   "id": "iepirkumi-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.iepirkumi.lv",
   "url": "https://www.iepirkumi.lv/",
   "status": "no-deals",
@@ -508,15 +503,15 @@
   "name": "Kimbino (каталоги)",
   "category": "deals",
   "id": "kimbino-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.kimbino.lv",
   "url": "https://www.kimbino.lv/",
   "status": "no-deals",
   "platform": "html",
   "saleLinks": [
    "https://www.kimbino.lv/promo/",
-   "https://www.kimbino.lv/lidl/lidl-black-friday-nepartikas-precu-piedavajums-no-pirmdienas-23-11-2026-6004272/",
-   "https://www.kimbino.lv/top/top-akciju-buklets-no-piektdienas-20-11-2026-6004265/"
+   "https://www.kimbino.lv/lidl/lidl-akciju-buklets-no-pirmdienas-30-11-2026-6004327/",
+   "https://www.kimbino.lv/mego/mego-akciju-buklets-no-pirmdienas-30-11-2026-6004303/"
   ],
   "sample": 0,
   "note": "Цен со скидкой на сайте не найдено даже в браузере (акции в PDF/картинках/приложении)"
@@ -526,7 +521,7 @@
   "name": "Kuponi.lv",
   "category": "deals",
   "id": "kuponi-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ERR_TLS_CERT_ALTNAME_INVALID"
  },
@@ -535,7 +530,7 @@
   "name": "Kurpirkt.lv",
   "category": "deals",
   "id": "kurpirkt-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -544,7 +539,7 @@
   "name": "LetsGo",
   "category": "deals",
   "id": "letsgo-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -553,7 +548,7 @@
   "name": "Perkam.lv",
   "category": "deals",
   "id": "perkam-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://perkam.lv",
   "url": "https://perkam.lv/",
   "status": "no-deals",
@@ -567,7 +562,7 @@
   "name": "Pricer.lv",
   "category": "deals",
   "id": "pricer-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -576,7 +571,7 @@
   "name": "Promokodi.lv",
   "category": "deals",
   "id": "promokodi-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -585,7 +580,7 @@
   "name": "Salidzini.lv",
   "category": "deals",
   "id": "salidzini-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -594,7 +589,7 @@
   "name": "Tiendeo",
   "category": "deals",
   "id": "tiendeo-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -603,7 +598,7 @@
   "name": "Vietas",
   "category": "deals",
   "id": "vietas-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -612,7 +607,7 @@
   "name": "VisasAkcijas.lv",
   "category": "deals",
   "id": "visasakcijas-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.visasakcijas.lv",
   "url": "https://www.visasakcijas.lv/",
   "status": "no-deals",
@@ -630,7 +625,7 @@
   "name": "Bolt Food",
   "category": "delivery",
   "id": "food-bolt-eu",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://food.bolt.eu",
   "url": "https://food.bolt.eu/",
   "status": "no-deals",
@@ -644,7 +639,7 @@
   "name": "Wolt",
   "category": "delivery",
   "id": "wolt-com",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://wolt.com",
   "url": "https://wolt.com/",
   "status": "no-deals",
@@ -658,7 +653,7 @@
   "name": "220.lv",
   "category": "electronics",
   "id": "220-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://220.lv",
   "url": "https://220.lv/lv/",
   "status": "blocked",
@@ -666,7 +661,7 @@
   "saleLinks": [
    "https://220.lv/lv/super/outlet",
    "https://220.lv/lv/lapaspuse/marketplace-ipasie-piedavajumi",
-   "https://220.lv/lv/super/black-friday?source=HeaderRunningLine"
+   "https://220.lv/lv/lapaspuse/black-friday?source=HeaderRunningLine"
   ],
   "sample": 0,
   "note": "проверка бота (в браузере)"
@@ -676,7 +671,7 @@
   "name": "AiO.lv",
   "category": "electronics",
   "id": "aio-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -685,7 +680,7 @@
   "name": "Dateks",
   "category": "electronics",
   "id": "dateks-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -694,16 +689,16 @@
   "name": "Datorcentrs",
   "category": "electronics",
   "id": "datorcentrs-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
-  "note": "EHOSTUNREACH"
+  "note": "UND_ERR_CONNECT_TIMEOUT"
  },
  {
   "domain": "elkor.lv",
   "name": "Elkor",
   "category": "electronics",
   "id": "elkor-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "fetch failed"
  },
@@ -717,17 +712,21 @@
   "url": "https://www.euronics.lv/",
   "status": "auto",
   "platform": "html",
+  "saleLinks": [],
+  "sample": 9,
+  "note": "проверка бота (в браузере)",
   "saleUrls": [
    "https://www.euronics.lv/jaunumi/melnas-piektdienas-piedavajumi-10-izdevigi-pirkumi"
   ],
-  "sample": 9
+  "failedChecks": 1,
+  "lastCheckNote": "blocked: проверка бота (в браузере)"
  },
  {
   "domain": "gigant.lv",
   "name": "Gigant",
   "category": "electronics",
   "id": "gigant-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.gigant.lv",
   "url": "https://www.gigant.lv/",
   "status": "no-deals",
@@ -741,7 +740,7 @@
   "name": "iDeal",
   "category": "electronics",
   "id": "ideal-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://cec.lv",
   "url": "https://cec.lv/",
   "status": "no-deals",
@@ -755,7 +754,7 @@
   "name": "iStore",
   "category": "electronics",
   "id": "istore-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -764,16 +763,16 @@
   "name": "Mi Store",
   "category": "electronics",
   "id": "mistore-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
-  "note": "ENOTFOUND"
+  "note": "UND_ERR_CONNECT_TIMEOUT"
  },
  {
   "domain": "ordi.lv",
   "name": "Ordi",
   "category": "electronics",
   "id": "ordi-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -782,7 +781,7 @@
   "name": "RD Electronics",
   "category": "electronics",
   "id": "rdveikals-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -791,7 +790,7 @@
   "name": "Techshop",
   "category": "electronics",
   "id": "techshop-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -800,7 +799,7 @@
   "name": "Topelectronic",
   "category": "electronics",
   "id": "topelectronic-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -809,7 +808,7 @@
   "name": "Varle",
   "category": "electronics",
   "id": "varle-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://varle.lv",
   "url": "https://varle.lv/",
   "status": "no-deals",
@@ -823,7 +822,7 @@
   "name": "Apranga",
   "category": "fashion",
   "id": "apranga-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://soulz.lt",
   "url": "https://soulz.lt/lt",
   "status": "no-deals",
@@ -837,7 +836,7 @@
   "name": "Bikkembergs",
   "category": "fashion",
   "id": "bikkembergs-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -846,7 +845,7 @@
   "name": "CCC",
   "category": "fashion",
   "id": "ccc-eu-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://ccc.eu",
   "url": "https://ccc.eu/lv/lv/",
   "status": "no-deals",
@@ -860,16 +859,16 @@
   "name": "Deichmann",
   "category": "fashion",
   "id": "deichmann-com-lv-lv",
-  "checked": "2026-11-22",
-  "status": "unavailable",
-  "note": "HTTP 404"
+  "checked": "2026-11-29",
+  "status": "blocked",
+  "note": "HTTP 503, проверка бота"
  },
  {
   "domain": "denimdream.lv",
   "name": "Denim Dream",
   "category": "fashion",
   "id": "denimdream-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -878,7 +877,7 @@
   "name": "ECCO",
   "category": "fashion",
   "id": "ecco-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.fruits.co",
   "url": "https://www.fruits.co/en/domain/ecco.lv",
   "status": "no-deals",
@@ -892,7 +891,7 @@
   "name": "Euroskor",
   "category": "fashion",
   "id": "euroskor-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ERR_TLS_CERT_ALTNAME_INVALID"
  },
@@ -901,7 +900,7 @@
   "name": "Glamour",
   "category": "fashion",
   "id": "glamour-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -910,7 +909,7 @@
   "name": "H&M",
   "category": "fashion",
   "id": "hm-com-lv-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -919,7 +918,7 @@
   "name": "KappAhl",
   "category": "fashion",
   "id": "kappahl-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ERR_TLS_CERT_ALTNAME_INVALID"
  },
@@ -928,7 +927,7 @@
   "name": "Lindex",
   "category": "fashion",
   "id": "lindex-com-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -937,7 +936,7 @@
   "name": "Lindex",
   "category": "fashion",
   "id": "lindex-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -946,7 +945,7 @@
   "name": "Mohito",
   "category": "fashion",
   "id": "mohito-com-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.mohito.com",
   "url": "https://www.mohito.com/special/store/?nolang=true",
   "status": "no-deals",
@@ -960,7 +959,7 @@
   "name": "New Yorker",
   "category": "fashion",
   "id": "newyorker-de-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.newyorker.de",
   "url": "https://www.newyorker.de/lv/",
   "status": "no-deals",
@@ -974,7 +973,7 @@
   "name": "Pink Panther",
   "category": "fashion",
   "id": "pinkpanther-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -983,7 +982,7 @@
   "name": "Reserved",
   "category": "fashion",
   "id": "reserved-com-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.reserved.com",
   "url": "https://www.reserved.com/special/store/?nolang=true",
   "status": "no-deals",
@@ -997,7 +996,7 @@
   "name": "Sinsay",
   "category": "fashion",
   "id": "sinsay-com-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.sinsay.com",
   "url": "https://www.sinsay.com/special/store/?nolang=true",
   "status": "no-deals",
@@ -1011,7 +1010,7 @@
   "name": "Takko",
   "category": "fashion",
   "id": "takko-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.takko.com",
   "url": "https://www.takko.com/",
   "status": "no-deals",
@@ -1025,7 +1024,7 @@
   "name": "Zara",
   "category": "fashion",
   "id": "zara-com-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1034,7 +1033,7 @@
   "name": "Burger King",
   "category": "fastfood",
   "id": "burgerking-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://burgerking.lv",
   "url": "https://burgerking.lv/",
   "status": "no-deals",
@@ -1050,7 +1049,7 @@
   "name": "Caffeine",
   "category": "fastfood",
   "id": "caffeine-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://caffeine.lv",
   "url": "https://caffeine.lv/",
   "status": "no-deals",
@@ -1062,7 +1061,7 @@
   "name": "Čili Pica",
   "category": "fastfood",
   "id": "cilipica-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ERR_TLS_CERT_ALTNAME_INVALID"
  },
@@ -1071,7 +1070,7 @@
   "name": "Domino's",
   "category": "fastfood",
   "id": "dominos-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://dominospizza.lv",
   "url": "https://dominospizza.lv/lv/riga/",
   "status": "blocked",
@@ -1085,7 +1084,7 @@
   "name": "Hesburger",
   "category": "fastfood",
   "id": "hesburger-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.hesburger.lv",
   "url": "https://www.hesburger.lv/",
   "status": "no-deals",
@@ -1101,16 +1100,12 @@
   "name": "KFC",
   "category": "fastfood",
   "id": "kfc-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://kfc.lv",
   "url": "https://kfc.lv/",
   "status": "no-deals",
   "platform": "html",
-  "saleLinks": [
-   "https://kfc.lv/akcijas-piedavjumi/",
-   "https://kfc.lv/produktiem/pusdienu-piedavajums-1/",
-   "https://kfc.lv/produktiem/pusdienu-piedavajums-2/"
-  ],
+  "saleLinks": [],
   "sample": 0,
   "note": "Цен со скидкой на сайте не найдено даже в браузере (акции в PDF/картинках/приложении)"
  },
@@ -1119,7 +1114,7 @@
   "name": "Lido",
   "category": "fastfood",
   "id": "lido-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.lido.lv",
   "url": "https://www.lido.lv/lv/",
   "status": "blocked",
@@ -1135,7 +1130,7 @@
   "name": "Pica Lulū",
   "category": "fastfood",
   "id": "picalulu-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1144,7 +1139,7 @@
   "name": "Pizza Jazz",
   "category": "fastfood",
   "id": "pizzajazz-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1153,7 +1148,7 @@
   "name": "Subway",
   "category": "fastfood",
   "id": "subway-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "EAI_AGAIN"
  },
@@ -1162,7 +1157,7 @@
   "name": "Vapiano",
   "category": "fastfood",
   "id": "vapiano-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://vapiano.lv",
   "url": "https://vapiano.lv/",
   "status": "no-deals",
@@ -1176,7 +1171,7 @@
   "name": "Apollo Kino",
   "category": "fun",
   "id": "apollokino-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1185,15 +1180,15 @@
   "name": "Biļešu serviss",
   "category": "fun",
   "id": "bilesuserviss-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.bilesuserviss.lv",
   "url": "https://www.bilesuserviss.lv/",
   "status": "no-deals",
   "platform": "html",
   "saleLinks": [
-   "https://www.bilesuserviss.lv/vispareja-informacija/promoters/411/logo",
-   "https://www.bilesuserviss.lv/vispareja-informacija/promoters/394/reklamas-iespejas",
-   "https://www.bilesuserviss.lv/vispareja-informacija/promoters/397/atskaites"
+   "https://www.bilesuserviss.lv/vispareja-informacija/for-promoters/f87d31be-cc60-41b1-a6c6-8023b26216d8/logo",
+   "https://www.bilesuserviss.lv/vispareja-informacija/for-promoters/605a266e-1878-4a2f-b6d7-d313ee124415/reklamas-iespejas",
+   "https://www.bilesuserviss.lv/vispareja-informacija/for-promoters/e25a2676-8f1b-4379-a5f3-1f032be4dc4a/atskaites"
   ],
   "sample": 0,
   "note": "Цен со скидкой на сайте не найдено даже в браузере (акции в PDF/картинках/приложении)"
@@ -1203,7 +1198,7 @@
   "name": "Cinamon",
   "category": "fun",
   "id": "cinamon-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1212,7 +1207,7 @@
   "name": "Forum Cinemas",
   "category": "fun",
   "id": "forumcinemas-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1221,7 +1216,7 @@
   "name": "Līvu akvaparks",
   "category": "fun",
   "id": "livuakvaparks-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1230,7 +1225,7 @@
   "name": "Ticketshop",
   "category": "fun",
   "id": "ticketshop-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://ticketshop.lv",
   "url": "https://ticketshop.lv/lv",
   "status": "no-deals",
@@ -1244,7 +1239,7 @@
   "name": "Aibe",
   "category": "groceries",
   "id": "aibe-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1253,39 +1248,39 @@
   "name": "Alkoutlet",
   "category": "groceries",
   "id": "alkoutlet-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://alkoutlet.lv",
   "url": "https://alkoutlet.lv/",
   "status": "auto",
   "platform": "html",
   "saleUrls": [
    "https://alkoutlet.lv/",
-   "https://alkoutlet.lv/krekls-alkoutlet-unisex-austere-isais.html"
+   "https://alkoutlet.lv/krekls-alkoutlet-unisex-kronis-balts.html"
   ],
-  "sample": 4
+  "sample": 5
  },
  {
   "domain": "barbora.lv",
   "name": "Barbora",
   "category": "groceries",
   "id": "barbora-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://barbora.lv",
   "url": "https://barbora.lv/",
   "status": "auto",
   "platform": "html",
   "saleUrls": [
    "https://barbora.lv/",
-   "https://barbora.lv/cl/WOEO/labakie-piedavajumi-47"
+   "https://barbora.lv/cl/V82I/labakie-piedavajumi-48"
   ],
-  "sample": 66
+  "sample": 68
  },
  {
   "domain": "citro.lv",
   "name": "Citro",
   "category": "groceries",
   "id": "citro-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://citro.lv",
   "url": "https://citro.lv/",
   "status": "no-deals",
@@ -1301,7 +1296,7 @@
   "name": "Elvi",
   "category": "groceries",
   "id": "elvi-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://elvi.lv",
   "url": "https://elvi.lv/",
   "status": "no-deals",
@@ -1319,9 +1314,9 @@
   "name": "Gardumi",
   "category": "groceries",
   "id": "gardumi-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://gardumi.lv",
-  "url": "https://gardumi.lv/",
+  "url": "https://gardumi.lv/par-mums",
   "status": "no-deals",
   "platform": "html",
   "saleLinks": [],
@@ -1333,7 +1328,7 @@
   "name": "LaTS",
   "category": "groceries",
   "id": "lats-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "HTTP 405"
  },
@@ -1342,7 +1337,7 @@
   "name": "Latvijas Balzams",
   "category": "groceries",
   "id": "latvijasbalzams-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ERR_TLS_CERT_ALTNAME_INVALID"
  },
@@ -1351,7 +1346,7 @@
   "name": "Mego",
   "category": "groceries",
   "id": "mego-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://mego.lv",
   "url": "https://mego.lv/",
   "status": "no-deals",
@@ -1367,7 +1362,7 @@
   "name": "Narvesen",
   "category": "groceries",
   "id": "narvesen-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://narvesen.lv",
   "url": "https://narvesen.lv/",
   "status": "no-deals",
@@ -1379,7 +1374,7 @@
   "name": "Nuko",
   "category": "groceries",
   "id": "nuko-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1388,7 +1383,7 @@
   "name": "Promo Cash&Carry",
   "category": "groceries",
   "id": "promo-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1397,7 +1392,7 @@
   "name": "Spirits & Wine",
   "category": "groceries",
   "id": "spiritsandwine-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.spiritsandwine.lv",
   "url": "https://www.spiritsandwine.lv/",
   "status": "no-deals",
@@ -1413,7 +1408,7 @@
   "name": "top!",
   "category": "groceries",
   "id": "top-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.top.lv",
   "url": "https://www.top.lv/",
   "status": "no-deals",
@@ -1427,7 +1422,7 @@
   "name": "Vesko",
   "category": "groceries",
   "id": "vesko-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1436,7 +1431,7 @@
   "name": "Vynoteka",
   "category": "groceries",
   "id": "vynoteka-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://vynoteka.lv",
   "url": "https://vynoteka.lv/",
   "status": "no-deals",
@@ -1454,7 +1449,7 @@
   "name": "Avoti",
   "category": "home",
   "id": "avoti-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.avoti.lv",
   "url": "https://www.avoti.lv/",
   "status": "no-deals",
@@ -1468,7 +1463,7 @@
   "name": "Depo",
   "category": "home",
   "id": "depo-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://depo.lv",
   "url": "https://depo.lv/",
   "status": "no-deals",
@@ -1482,7 +1477,7 @@
   "name": "Home4you",
   "category": "home",
   "id": "home4you-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.home4you.lv",
   "url": "https://www.home4you.lv/",
   "status": "auto",
@@ -1493,14 +1488,14 @@
    "https://www.home4you.lv/lv/piedavajumi/",
    "https://www.home4you.lv/lv/labakie-piedavajumi/"
   ],
-  "sample": 142
+  "sample": 144
  },
  {
   "domain": "ikea.lv",
   "name": "IKEA",
   "category": "home",
   "id": "ikea-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1509,7 +1504,7 @@
   "name": "Jumbo",
   "category": "home",
   "id": "jumbo-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1518,7 +1513,7 @@
   "name": "JYSK",
   "category": "home",
   "id": "jysk-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1527,7 +1522,7 @@
   "name": "Krūza",
   "category": "home",
   "id": "kruza-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1536,7 +1531,7 @@
   "name": "Ksenukai",
   "category": "home",
   "id": "ksenukai-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1545,7 +1540,7 @@
   "name": "Kurši",
   "category": "home",
   "id": "kursi-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1554,7 +1549,7 @@
   "name": "Lilija",
   "category": "home",
   "id": "lilija-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://lilija.lv",
   "url": "https://lilija.lv/",
   "status": "no-deals",
@@ -1568,7 +1563,7 @@
   "name": "Mājai un dārzam",
   "category": "home",
   "id": "majaiundarzam-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://majaiundarzam.lv",
   "url": "https://majaiundarzam.lv/",
   "status": "blocked",
@@ -1582,7 +1577,7 @@
   "name": "Mēbeles1",
   "category": "home",
   "id": "mebeles1-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1591,7 +1586,7 @@
   "name": "Pepco",
   "category": "home",
   "id": "pepco-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://pepco.lv",
   "url": "https://pepco.lv/",
   "status": "blocked",
@@ -1607,7 +1602,7 @@
   "name": "Pigu",
   "category": "home",
   "id": "pigu-lt-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1616,7 +1611,7 @@
   "name": "Sanistal",
   "category": "home",
   "id": "sanistal-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ECONNREFUSED"
  },
@@ -1625,7 +1620,7 @@
   "name": "Super Selection",
   "category": "home",
   "id": "superselection-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1634,7 +1629,7 @@
   "name": "TEDi",
   "category": "home",
   "id": "tedi-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1643,7 +1638,7 @@
   "name": "Baby City",
   "category": "kids",
   "id": "babycity-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.babycity.lv",
   "url": "https://www.babycity.lv/lv/",
   "status": "auto",
@@ -1653,7 +1648,7 @@
    "https://www.babycity.lv/lv/izpardosana-atlaides-nesummejas-un-attiecas-uz-noteiktam-precem/0525",
    "https://www.babycity.lv/lv/black-friday-2026"
   ],
-  "sample": 40,
+  "sample": 41,
   "note": "Страница распродажи (рендер в браузере), цены и срок из пометки «Regulārā cena / Akcija derīga līdz»",
   "saleUrls": [
    "https://www.babycity.lv/lv/izpardosana-atlaides-nesummejas-un-attiecas-uz-noteiktam-precem/0525"
@@ -1665,7 +1660,7 @@
   "name": "Babyland",
   "category": "kids",
   "id": "babyland-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1674,7 +1669,7 @@
   "name": "Babyshop",
   "category": "kids",
   "id": "babyshop-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "CERT_HAS_EXPIRED"
  },
@@ -1683,7 +1678,7 @@
   "name": "Bebe",
   "category": "kids",
   "id": "bebe-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "UND_ERR_SOCKET"
  },
@@ -1692,7 +1687,7 @@
   "name": "Bērnu pasaule",
   "category": "kids",
   "id": "bernupasaule-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://bernupasaule.lv",
   "url": "https://bernupasaule.lv/",
   "status": "no-deals",
@@ -1708,7 +1703,7 @@
   "name": "Bērnu preces",
   "category": "kids",
   "id": "bernuprecesrig-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1717,7 +1712,7 @@
   "name": "Bērnu preces online",
   "category": "kids",
   "id": "bernuprecesonline-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1726,7 +1721,7 @@
   "name": "Bērnu veikals",
   "category": "kids",
   "id": "bernuveikals-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -1735,7 +1730,7 @@
   "name": "Ciao Bimbi",
   "category": "kids",
   "id": "ciaobimbi-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1744,16 +1739,21 @@
   "name": "Gudrinieks",
   "category": "kids",
   "id": "gudrinieks-lv",
-  "checked": "2026-11-22",
-  "status": "unavailable",
-  "note": "HTTP 404"
+  "checked": "2026-11-29",
+  "origin": "https://gudrinieks.lv",
+  "url": "https://gudrinieks.lv/",
+  "status": "no-deals",
+  "platform": "html",
+  "saleLinks": [],
+  "sample": 0,
+  "note": "Цен со скидкой на сайте не найдено даже в браузере (акции в PDF/картинках/приложении)"
  },
  {
   "domain": "kidi.lv",
   "name": "Kidi",
   "category": "kids",
   "id": "kidi-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://kidi.lv",
   "url": "https://kidi.lv/",
   "status": "no-deals",
@@ -1767,7 +1767,7 @@
   "name": "Kids World",
   "category": "kids",
   "id": "kidsworld-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1776,16 +1776,23 @@
   "name": "Kidshop",
   "category": "kids",
   "id": "kidshop-lv",
-  "checked": "2026-11-22",
-  "status": "unavailable",
-  "note": "ENOTFOUND"
+  "checked": "2026-11-29",
+  "origin": "https://kidshop.lv",
+  "url": "https://kidshop.lv/",
+  "status": "auto",
+  "platform": "html",
+  "saleUrls": [
+   "https://kidshop.lv/",
+   "https://kidshop.lv/black-friday/"
+  ],
+  "sample": 11
  },
  {
   "domain": "kidsland.lv",
   "name": "Kidsland",
   "category": "kids",
   "id": "kidsland-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1794,7 +1801,7 @@
   "name": "Krabis",
   "category": "kids",
   "id": "krabis-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "EAI_AGAIN"
  },
@@ -1803,7 +1810,7 @@
   "name": "LEGO Store",
   "category": "kids",
   "id": "legostore-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1812,7 +1819,7 @@
   "name": "Lelle",
   "category": "kids",
   "id": "lelle-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://lelle.lv",
   "url": "https://lelle.lv/",
   "status": "no-deals",
@@ -1826,7 +1833,7 @@
   "name": "Lupilu",
   "category": "kids",
   "id": "lupilu-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1835,7 +1842,7 @@
   "name": "Mammām un bērniem",
   "category": "kids",
   "id": "mammasunbernu-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1844,7 +1851,7 @@
   "name": "Mazulis",
   "category": "kids",
   "id": "mazulis-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "UND_ERR_SOCKET"
  },
@@ -1853,23 +1860,24 @@
   "name": "Mimikid",
   "category": "kids",
   "id": "mimikid-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://mimikid.lv",
   "url": "https://mimikid.lv/",
   "status": "auto",
   "platform": "html",
   "saleUrls": [
    "https://mimikid.lv/",
-   "https://mimikid.lv/index.php?route=product/special"
+   "https://mimikid.lv/index.php?route=product/special",
+   "https://mimikid.lv/bugaboo"
   ],
-  "sample": 18
+  "sample": 31
  },
  {
   "domain": "mothercare.lv",
   "name": "Mothercare",
   "category": "kids",
   "id": "mothercare-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.babycity.lv",
   "url": "https://www.babycity.lv/lv/mothercare",
   "status": "auto",
@@ -1878,7 +1886,7 @@
    "https://www.babycity.lv/lv/visas-akcijas",
    "https://www.babycity.lv/lv/izpardosana-atlaides-nesummejas-un-attiecas-uz-noteiktam-precem/0525"
   ],
-  "sample": 64,
+  "sample": 65,
   "saleUrls": [
    "https://www.babycity.lv/lv/mothercare",
    "https://www.babycity.lv/lv/izpardosana-atlaides-nesummejas-un-attiecas-uz-noteiktam-precem/0525"
@@ -1889,7 +1897,7 @@
   "name": "Nordbaby",
   "category": "kids",
   "id": "nordbaby-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://nordbaby.lv",
   "url": "https://nordbaby.lv/",
   "status": "no-deals",
@@ -1903,7 +1911,7 @@
   "name": "Rotaļlietas.lv",
   "category": "kids",
   "id": "rotallietas-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "EAI_AGAIN"
  },
@@ -1912,7 +1920,7 @@
   "name": "Rotaļu",
   "category": "kids",
   "id": "rotalu-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1921,7 +1929,7 @@
   "name": "Skyhunters",
   "category": "kids",
   "id": "skyhunters-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://skyhunters.lv",
   "url": "https://skyhunters.lv/",
   "status": "auto",
@@ -1937,7 +1945,7 @@
   "name": "Smart Kids",
   "category": "kids",
   "id": "smart-kids-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1946,7 +1954,7 @@
   "name": "Toys.lv",
   "category": "kids",
   "id": "toys-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "UND_ERR_CONNECT_TIMEOUT"
  },
@@ -1955,7 +1963,7 @@
   "name": "Tutu",
   "category": "kids",
   "id": "tutu-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -1964,7 +1972,7 @@
   "name": "Dino Zoo",
   "category": "pets",
   "id": "dinozoo-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.dinozoo.lv",
   "url": "https://www.dinozoo.lv/",
   "status": "auto",
@@ -1982,15 +1990,15 @@
   "name": "Pet City",
   "category": "pets",
   "id": "petcity-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.petcity.lv",
   "url": "https://www.petcity.lv/",
   "status": "no-deals",
   "platform": "html",
   "saleLinks": [
    "https://www.petcity.lv/akcija",
-   "https://www.petcity.lv/akcija/petcity-draugs-menesa-piedavajums",
-   "https://www.petcity.lv/akcija/perc-vairak-maksa-mazak"
+   "https://www.petcity.lv/akcija/melna-nedela",
+   "https://www.petcity.lv/akcija/petcity-draugs-6-1"
   ],
   "sample": 0,
   "note": "Цен со скидкой на сайте не найдено даже в браузере (акции в PDF/картинках/приложении)"
@@ -2000,7 +2008,7 @@
   "name": "Zoocentrs",
   "category": "pets",
   "id": "zoocentrs-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://zoocentrs.lv",
   "url": "https://zoocentrs.lv/",
   "status": "auto",
@@ -2011,14 +2019,14 @@
    "https://zoocentrs.lv/akcija/jaunakas_preces",
    "https://zoocentrs.lv/akcija/super_piedavajumi"
   ],
-  "sample": 100
+  "sample": 98
  },
  {
   "domain": "zoomaxi.lv",
   "name": "Zoomaxi",
   "category": "pets",
   "id": "zoomaxi-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -2027,7 +2035,7 @@
   "name": "Adidas",
   "category": "sport",
   "id": "adidas-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "CERT_HAS_EXPIRED"
  },
@@ -2036,7 +2044,7 @@
   "name": "Decathlon",
   "category": "sport",
   "id": "decathlon-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  },
@@ -2045,7 +2053,7 @@
   "name": "Intersport",
   "category": "sport",
   "id": "intersport-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ERR_SSL_TLSV1_UNRECOGNIZED_NAME"
  },
@@ -2054,7 +2062,7 @@
   "name": "Nike",
   "category": "sport",
   "id": "nike-com-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "HTTP 500"
  },
@@ -2063,7 +2071,7 @@
   "name": "Rademar",
   "category": "sport",
   "id": "rademar-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -2072,35 +2080,42 @@
   "name": "Sportland",
   "category": "sport",
   "id": "sportland-lv",
-  "checked": "2026-11-15",
+  "checked": "2026-11-29",
   "origin": "https://sportland.lv",
   "url": "https://sportland.lv/",
   "status": "auto",
   "platform": "browser",
   "saleLinks": [],
-  "sample": 4,
-  "note": "Цен со скидкой на сайте не найдено даже в браузере (акции в PDF/картинках/приложении)",
+  "sample": 68,
   "saleUrls": [
-   "https://sportland.lv/"
-  ],
-  "failedChecks": 1,
-  "lastCheckNote": "no-deals: Цен со скидкой на сайте не найдено даже в браузере (акции в PDF/картинках/приложении)"
+   "https://sportland.lv/",
+   "https://sportland.lv/kampana/black-friday-ipasie-piedavajumi",
+   "https://sportland.lv/kampana/black-friday-ipasie-piedavajumi?sortKey=position&sortDirection=ASC"
+  ]
  },
  {
   "domain": "sportsdirect.lv",
   "name": "Sports Direct",
   "category": "sport",
   "id": "sportsdirect-lv",
-  "checked": "2026-11-22",
-  "status": "blocked",
-  "note": "HTTP 403, проверка бота"
+  "checked": "2026-11-29",
+  "origin": "https://www.sportsdirect.lv",
+  "url": "https://www.sportsdirect.lv/",
+  "status": "no-deals",
+  "platform": "html",
+  "saleLinks": [
+   "https://www.sportsdirect.lv/daily-deals",
+   "https://www.sportsdirect.lv/sale"
+  ],
+  "sample": 0,
+  "note": "Публичных цен со скидкой не найдено (акции в PDF/картинках/приложении)"
  },
  {
   "domain": "sportsshop.lv",
   "name": "Sportsshop",
   "category": "sport",
   "id": "sportsshop-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -2109,7 +2124,7 @@
   "name": "Veloprieks",
   "category": "sport",
   "id": "veloprieks-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "unavailable",
   "note": "ENOTFOUND"
  },
@@ -2118,7 +2133,7 @@
   "name": "XXL",
   "category": "sport",
   "id": "xxl-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://xxl.lv",
   "url": "https://xxl.lv/",
   "status": "no-deals",
@@ -2132,44 +2147,34 @@
   "name": "Bite",
   "category": "telecom",
   "id": "bite-lv",
-  "checked": "2026-11-15",
-  "status": "auto",
-  "note": "HTTP 403, проверка бота",
+  "checked": "2026-11-29",
   "origin": "https://www.bite.lv",
   "url": "https://www.bite.lv/lv",
+  "status": "auto",
   "platform": "html",
   "saleUrls": [
+   "https://www.bite.lv/lv",
    "https://www.bite.lv/lv/akcijas",
-   "https://www.bite.lv/lv/noliktavas-izpardosana"
+   "https://www.bite.lv/lv/noliktavas-izpardosana",
+   "https://www.bite.lv/lv/piedavajumi"
   ],
-  "sample": 86,
-  "failedChecks": 1,
-  "lastCheckNote": "blocked: HTTP 403, проверка бота"
+  "sample": 82
  },
  {
   "domain": "lmt.lv",
   "name": "LMT",
   "category": "telecom",
   "id": "lmt-lv",
-  "checked": "2026-11-22",
-  "origin": "https://www.lmt.lv",
-  "url": "https://www.lmt.lv/",
-  "status": "no-deals",
-  "platform": "html",
-  "saleLinks": [
-   "https://www.lmt.lv/akcijas",
-   "https://www.lmt.lv/veikals/izpardosana",
-   "https://www.lmt.lv/akcijas/melna-piektdiena?utm_source=lmt&utm_medium=owned&utm_content=giga&utm_campaign=261116_iekartas_black_friday"
-  ],
-  "sample": 0,
-  "note": "Цен со скидкой на сайте не найдено даже в браузере (акции в PDF/картинках/приложении)"
+  "checked": "2026-11-29",
+  "status": "unavailable",
+  "note": "ECONNRESET"
  },
  {
   "domain": "tele2.lv",
   "name": "Tele2",
   "category": "telecom",
   "id": "tele2-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.tele2.lv",
   "url": "https://www.tele2.lv/",
   "status": "no-deals",
@@ -2187,7 +2192,7 @@
   "name": "Tet",
   "category": "telecom",
   "id": "tet-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.tet.lv",
   "url": "https://www.tet.lv/",
   "status": "no-deals",
@@ -2205,15 +2210,15 @@
   "name": "airBaltic",
   "category": "travel",
   "id": "airbaltic-com",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "origin": "https://www.airbaltic.com",
   "url": "https://www.airbaltic.com/en/index",
   "status": "no-deals",
   "platform": "html",
   "saleLinks": [
    "https://www.airbaltic.com/en/flight-deals/flights",
-   "https://www.airbaltic.com/en/flight-deals/flights-to-kuusamo",
-   "https://www.airbaltic.com/en/flight-deals/flights-to-alicante"
+   "https://www.airbaltic.com/en/campaign/sale",
+   "https://www.airbaltic.com/en/campaign/sale-business"
   ],
   "sample": 0,
   "note": "Цен со скидкой на сайте не найдено даже в браузере (акции в PDF/картинках/приложении)"
@@ -2223,7 +2228,7 @@
   "name": "Pasažieru vilciens",
   "category": "travel",
   "id": "pv-lv",
-  "checked": "2026-11-22",
+  "checked": "2026-11-29",
   "status": "blocked",
   "note": "HTTP 403, проверка бота"
  }
