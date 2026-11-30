@@ -4,7 +4,7 @@
 // BlockedError, и источник помечается как «ручной ввод».
 
 export const USER_AGENT =
-  'Mozilla/5.0 (compatible; KuponiLV/1.0; personal deal aggregator; +https://github.com/superinteligencehub/Kuponi-LV)';
+  'Mozilla/5.0 (compatible; KuponiLV/1.0; personal deal aggregator; +https://github.com/superintelligencehub/Kuponi-LV)';
 
 export class BlockedError extends Error {
   constructor(message) {

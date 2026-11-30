@@ -11,7 +11,7 @@ crons = ["0 5 * * *", "0 6 * * *"]
 VAPID_PUBLIC_KEY = ""
 VAPID_SUBJECT = "mailto:you@example.com"
 # Сайт приложения (GitHub Pages), с которого разрешены подписки
-ALLOWED_ORIGIN = "https://superinteligencehub.github.io"
+ALLOWED_ORIGIN = "https://superintelligencehub.github.io"
 
 # KV для подписок: `npx wrangler kv namespace create SUBS` и вставьте id
 [[kv_namespaces]]

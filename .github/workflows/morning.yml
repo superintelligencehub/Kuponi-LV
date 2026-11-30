@@ -25,4 +25,4 @@ jobs:
       - run: node scrapers/notify-ntfy.js ${{ github.event_name == 'workflow_dispatch' && '--force' || '' }}
         env:
           NTFY_TOPIC: ${{ vars.NTFY_TOPIC || 'kuponi-lv-d4208b90d063' }}
-          KUPONI_APP_URL: ${{ vars.KUPONI_APP_URL || 'https://superinteligencehub.github.io/Kuponi-LV/web' }}
+          KUPONI_APP_URL: ${{ vars.KUPONI_APP_URL || 'https://superintelligencehub.github.io/Kuponi-LV/web' }}

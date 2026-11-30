@@ -3,7 +3,7 @@
 PWA, которое каждый день автоматически собирает акции магазинов Латвии и показывает их
 **по-русски**, отсортированными по реальной выгоде в евро.
 
-- **Приложение:** `https://superinteligencehub.github.io/Kuponi-LV/web/` (после включения GitHub Pages, см. ниже)
+- **Приложение:** `https://superintelligencehub.github.io/Kuponi-LV/web/` (после включения GitHub Pages, см. ниже)
 - **Данные:** `data/coupons.json` — обновляет GitHub Actions раз в сутки
 - **Без платных сервисов и без ключей в клиенте.**
 
@@ -105,7 +105,7 @@ npm run serve            # http://localhost:8080/web/
 ```
 
 1. **GitHub Pages:** Settings → Pages → Source: Deploy from a branch → `main` / `(root)` → Save.
-   Приложение откроется по адресу `https://superinteligencehub.github.io/Kuponi-LV/web/`.
+   Приложение откроется по адресу `https://superintelligencehub.github.io/Kuponi-LV/web/`.
 2. **Автообновление:** workflow `kuponi-scrape.yml` запускается по расписанию на ветке по
    умолчанию (после слияния в `main`). Ручной запуск: Actions → «Kuponi LV — сбор купонов» → Run.
    Нужны права: Settings → Actions → General → Workflow permissions → *Read and write*.
